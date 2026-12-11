@@ -78,6 +78,7 @@ Outside data (public datasets, scraped data, Hugging Face datasets, Kaggle expor
 3. **No ingestion, download, purchase, or governed mirror happens under the audit itself.** Any follow-up requires a new, narrowly scoped issue.
 4. **Fail closed on license conflicts.** No declared license means no redistribution rights. A license tag that contradicts the access mode (e.g. MIT tag on a paid gate) is unresolved, not permissive. Relabeled scraped content keeps its upstream obligations.
 5. **Prefer first-hand upstreams.** If a dataset repackages a source this repo already integrates (e.g. nflverse via `nflreadpy`), derive in-house instead of importing a middleman.
+6. **Fantasy Points Data is `rejected` for ingestion.** TIBER currently limits use to the Harrison Wallace III study. Joe may share manually selected observations for private AI-assisted interpretation under the [TIBER-Ops runbook](https://github.com/Prometheus-Frameworks/TIBER-Ops/blob/main/runbooks/fantasy-points-data-suite.md). Agents and scripts must not log into or pull from the Data Suite, mirror its exports, or use its data in pipelines, model training, fine-tuning or automated projections. Those uses require separate written permission from Fantasy Points.
 
 Worked precedent: `docs/audits/huggingface-nfl-dataset-eligibility-2026-07-05.md`.
 
